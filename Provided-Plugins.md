@@ -1,15 +1,24 @@
 ## Plugins provided by DPM
-- Medieval Factions
-- SimpleSkills
-- WildPets
-- FoodSpoilage
-- Medieval Roleplay Engine
-- Alternate Account Finder
-- More Recipes
-- Player Lore
-- Activity Tracker
-- Dan's Essentials
-- Nether Access Controller
-- Mailboxes
-- Fiefs
-- Medieval Economy
+- activitytracker
+- alternateaccountfinder
+- chathub
+- conquestrecipes
+- currencies
+- dansessentials
+- dansspawnsystem
+- easylinks
+- examplemfexpansion
+- fiefs
+- foodspoilage
+- itemdisabler
+- mailboxes
+- medievaleconomy
+- medievalfactions
+- medievalroleplayengine
+- modassist
+- morerecipes
+- netheraccesscontroller
+- nomorecreepers
+- playerlore
+- simpleskills
+- wildpets
